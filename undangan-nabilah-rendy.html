@@ -919,6 +919,108 @@ button {
 .reveal-delay-4 { transition-delay: 0.48s; }
 
 /* ==========================================================================
+   APPLE iOS 27 LIQUID GLASS (OPTICAL REFRACTION + SPECULAR RIM LIGHT)
+   ========================================================================== */
+.liquid-glass-pill,
+.desktop-monogram-seal,
+.desktop-caption .desktop-meta-bar,
+.cover-royal-crest,
+.hero-monogram-pill {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 248, 232, 0.08) 50%, rgba(255, 255, 255, 0.16) 100%) !important;
+  backdrop-filter: blur(24px) saturate(190%) brightness(1.06) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(190%) brightness(1.06) !important;
+  border: 1px solid rgba(255, 248, 230, 0.44) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.62),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.28),
+    0 12px 30px rgba(18, 10, 6, 0.26) !important;
+}
+
+.hero-monogram-pill {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.58) 0%, rgba(250, 242, 228, 0.26) 55%, rgba(255, 255, 255, 0.44) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -1px 1px rgba(166, 124, 55, 0.25),
+    0 8px 24px rgba(45, 31, 23, 0.12) !important;
+}
+
+/* Surya Majapahit Rotating Celestial Halo + Card Ornament Layers */
+.mirror-halo-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.surya-halo-mount {
+  position: absolute;
+  width: 286px;
+  height: 286px;
+  pointer-events: none;
+  z-index: 0;
+  animation: suryaSpin 46s linear infinite;
+}
+
+.mirror-halo-stage.sm .surya-halo-mount {
+  width: 254px;
+  height: 254px;
+}
+
+.surya-halo-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@keyframes suryaSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.batik-parang-wrap {
+  width: 100%;
+  height: 22px;
+  line-height: 0;
+  margin: 2px 0;
+  opacity: 0.92;
+}
+.batik-parang-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.card-crown-wrap {
+  width: 156px;
+  margin: -4px auto 8px;
+  line-height: 0;
+}
+.card-crown-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-corner-orn {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
+  z-index: 2;
+}
+.card-corner-orn.tl { top: 4px; left: 4px; }
+.card-corner-orn.tr { top: 4px; right: 4px; transform: scaleX(-1); }
+.card-corner-orn.bl { bottom: 4px; left: 4px; transform: scaleY(-1); }
+.card-corner-orn.br { bottom: 4px; right: 4px; transform: scale(-1); }
+.card-corner-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ==========================================================================
    SECTION 1: HERO (ROYAL KERATON ARCH + GOLD NAMES + SCROLL CUE)
    ========================================================================== */
 .sec-hero {
@@ -1002,11 +1104,16 @@ button {
   position: relative;
   z-index: 2;
   margin: 18px auto 0;
-  padding: 24px 20px;
-  border-radius: 16px;
-  background: rgba(255, 251, 244, 0.72);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 10px 28px rgba(56, 39, 28, 0.08), inset 0 0 0 4px rgba(237, 229, 215, 0.7), inset 0 0 0 5px rgba(166, 124, 55, 0.22);
+  padding: 26px 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.56) 0%, rgba(248, 240, 226, 0.28) 52%, rgba(255, 253, 248, 0.48) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.24),
+    0 16px 36px rgba(56, 39, 28, 0.12);
 }
 
 .quote-text {
@@ -1095,11 +1202,16 @@ button {
   position: relative;
   z-index: 3;
   margin: 0 4px;
-  padding: 22px 16px 20px;
-  border-radius: 18px;
-  background: rgba(255, 251, 245, 0.72);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 12px 30px rgba(45, 31, 23, 0.08), inset 0 0 0 4px rgba(240, 232, 220, 0.75), inset 0 0 0 5px rgba(166, 124, 55, 0.22);
+  padding: 24px 18px 22px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.6) 0%, rgba(247, 238, 224, 0.3) 50%, rgba(255, 252, 246, 0.5) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.92),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.26),
+    0 16px 38px rgba(45, 31, 23, 0.12);
 }
 
 .person-role-badge {
@@ -1118,7 +1230,7 @@ button {
 
 .person-name {
   font-family: var(--font-display);
-  font-size: 1.44rem;
+  font-size: clamp(1.16rem, 4.4vw, 1.42rem);
   font-weight: 400;
   color: var(--ink-dark);
   margin-top: 12px;
@@ -1218,10 +1330,15 @@ button {
 }
 
 .cd-item {
-  background: linear-gradient(180deg, rgba(255, 251, 245, 0.92), rgba(235, 224, 208, 0.85));
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 6px 16px rgba(45, 31, 23, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.72) 0%, rgba(243, 233, 217, 0.38) 55%, rgba(255, 255, 255, 0.56) 100%);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.92),
+    inset 0 -1px 1px rgba(166, 124, 55, 0.22),
+    0 8px 20px rgba(45, 31, 23, 0.1);
+  border-radius: 14px;
   padding: 11px 4px;
 }
 
@@ -1269,12 +1386,18 @@ button {
 }
 
 .event-block {
-  padding: 20px 14px;
+  position: relative;
+  padding: 24px 16px;
   margin: 4px 0;
-  border-radius: 16px;
-  background: rgba(255, 251, 245, 0.68);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 8px 22px rgba(45, 31, 23, 0.06);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.58) 0%, rgba(248, 239, 224, 0.3) 55%, rgba(255, 252, 246, 0.48) 100%);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.24),
+    0 14px 32px rgba(45, 31, 23, 0.1);
 }
 
 .event-heading {
@@ -1447,11 +1570,16 @@ button {
 .story-item {
   position: relative;
   margin-bottom: 14px;
-  padding: 14px 16px;
-  border-radius: 14px;
-  background: rgba(255, 248, 236, 0.05);
-  border: 1px solid rgba(229, 200, 139, 0.26);
-  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.22);
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 250, 240, 0.12) 0%, rgba(255, 248, 236, 0.04) 55%, rgba(229, 200, 139, 0.09) 100%);
+  backdrop-filter: blur(20px) saturate(175%);
+  -webkit-backdrop-filter: blur(20px) saturate(175%);
+  border: 1px solid rgba(255, 244, 222, 0.26);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 250, 238, 0.28),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.2),
+    0 10px 26px rgba(14, 8, 5, 0.3);
 }
 
 .story-item:last-child {
@@ -1537,11 +1665,16 @@ button {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 20px 18px;
-  border-radius: 16px;
-  background: rgba(255, 251, 245, 0.78);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 10px 26px rgba(45, 31, 23, 0.08);
+  padding: 22px 18px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.62) 0%, rgba(248, 240, 226, 0.34) 55%, rgba(255, 253, 248, 0.5) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.22),
+    0 14px 32px rgba(45, 31, 23, 0.1);
 }
 
 .form-field label,
@@ -1916,11 +2049,14 @@ button {
   gap: 4px;
   padding: 5px 8px;
   border-radius: 999px;
-  background: rgba(46, 33, 26, 0.88);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(229, 200, 139, 0.36);
-  box-shadow: 0 12px 30px rgba(14, 8, 5, 0.48);
+  background: linear-gradient(135deg, rgba(64, 46, 36, 0.62) 0%, rgba(36, 25, 19, 0.48) 55%, rgba(74, 53, 41, 0.58) 100%);
+  backdrop-filter: blur(28px) saturate(210%) brightness(1.1);
+  -webkit-backdrop-filter: blur(28px) saturate(210%) brightness(1.1);
+  border: 1px solid rgba(255, 245, 224, 0.36);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 250, 238, 0.48),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.28),
+    0 14px 36px rgba(12, 7, 4, 0.52);
 }
 
 .nav-dot-btn {
@@ -1931,14 +2067,15 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: rgba(245, 239, 230, 0.74);
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  color: rgba(245, 239, 230, 0.78);
+  transition: background 0.22s ease, color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
 }
 
 .nav-dot-btn:hover,
 .nav-dot-btn.is-active {
-  background: rgba(216, 197, 174, 0.22);
+  background: linear-gradient(135deg, rgba(255, 248, 232, 0.34), rgba(212, 175, 55, 0.22));
   color: #FFFFFF;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
 .nav-tooltip {
@@ -1980,15 +2117,18 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(46, 33, 26, 0.88);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(229, 200, 139, 0.38);
+  background: linear-gradient(135deg, rgba(68, 49, 38, 0.64) 0%, rgba(36, 25, 19, 0.5) 100%);
+  backdrop-filter: blur(26px) saturate(200%) brightness(1.08);
+  -webkit-backdrop-filter: blur(26px) saturate(200%) brightness(1.08);
+  border: 1px solid rgba(255, 245, 224, 0.38);
   color: #FAF4EB;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.42);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 250, 238, 0.52),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.28),
+    0 10px 26px rgba(12, 7, 4, 0.44);
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
@@ -2558,11 +2698,14 @@ button {
 
         <div class="cover-content">
           <div class="cover-royal-crest" aria-hidden="true">N &bull; R</div>
-          <div class="mirror-frame-box sm">
-            <div class="mirror-photo-mask">
-              <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-closeup.jpg" alt="Potret Nabilah dan Rendy mengenakan busana adat Jawa Solo" />
+          <div class="mirror-halo-stage sm">
+            <div class="surya-halo-mount" data-ornament="surya-halo"></div>
+            <div class="mirror-frame-box sm">
+              <div class="mirror-photo-mask">
+                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-closeup.jpg" alt="Potret Nabilah dan Rendy mengenakan busana adat Jawa Solo" />
+              </div>
+              <img class="mirror-frame-overlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/ornaments/mirror-frame.png" alt="" aria-hidden="true" />
             </div>
-            <img class="mirror-frame-overlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/ornaments/mirror-frame.png" alt="" aria-hidden="true" />
           </div>
 
           <p class="cover-eyebrow">The Wedding Of</p>
@@ -2600,11 +2743,14 @@ button {
 
           <div class="hero-inner">
             <div class="hero-monogram-pill reveal" aria-hidden="true">NABILAH &bull; RENDY</div>
-            <div class="mirror-frame-box lg reveal-zoom">
-              <div class="mirror-photo-mask">
-                <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-closeup.jpg" alt="Nabilah dan Rendy dalam balutan busana beludru adat Jawa" />
+            <div class="mirror-halo-stage">
+              <div class="surya-halo-mount" data-ornament="surya-halo"></div>
+              <div class="mirror-frame-box lg reveal-zoom">
+                <div class="mirror-photo-mask">
+                  <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-closeup.jpg" alt="Nabilah dan Rendy dalam balutan busana beludru adat Jawa" />
+                </div>
+                <img class="mirror-frame-overlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/ornaments/mirror-frame.png" alt="" aria-hidden="true" />
               </div>
-              <img class="mirror-frame-overlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/ornaments/mirror-frame.png" alt="" aria-hidden="true" />
             </div>
 
             <p class="hero-eyebrow reveal reveal-delay-1">The Wedding Of</p>
@@ -2619,6 +2765,7 @@ button {
 
         <!-- SECTION 2: QUOTE (QS. AR-RUM 21) -->
         <section class="sec sec-parchment sec-quote" id="sec-quote">
+          <div class="batik-parang-wrap" data-ornament="parang-dark"></div>
           <div data-ornament="foliage-tl"></div>
           <div data-ornament="foliage-tr"></div>
           <div class="mirror-frame-wide reveal-zoom">
@@ -2629,12 +2776,17 @@ button {
           </div>
 
           <div class="quote-cartouche reveal">
-            <div class="jawa-divider-wrap" style="margin:0 auto 6px" data-ornament="jawa-divider-dark"></div>
+            <div class="card-corner-orn tl" data-ornament="card-corner-dark"></div>
+            <div class="card-corner-orn tr" data-ornament="card-corner-dark"></div>
+            <div class="card-corner-orn bl" data-ornament="card-corner-dark"></div>
+            <div class="card-corner-orn br" data-ornament="card-corner-dark"></div>
+            <div class="card-crown-wrap" data-ornament="card-crown-dark"></div>
             <blockquote class="quote-text">
               &ldquo;Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.&rdquo;
             </blockquote>
             <p class="quote-ref">&mdash; QS. Ar-Rum : 21 &mdash;</p>
           </div>
+          <div class="batik-parang-wrap" style="margin-top:26px" data-ornament="parang-dark"></div>
         </section>
 
         <!-- SECTION 3: MEMPELAI (BRIDE & GROOM) -->
@@ -2655,6 +2807,11 @@ button {
 
             <!-- Bride -->
             <article class="person-card reveal-left">
+              <div class="card-corner-orn tl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn tr" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn bl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn br" data-ornament="card-corner-dark"></div>
+              <div class="card-crown-wrap" data-ornament="card-crown-dark"></div>
               <span class="person-role-badge">Mempelai Wanita</span>
               <div class="mirror-frame-box sm">
                 <div class="mirror-photo-mask">
@@ -2680,6 +2837,11 @@ button {
 
             <!-- Groom -->
             <article class="person-card reveal-right">
+              <div class="card-corner-orn tl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn tr" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn bl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn br" data-ornament="card-corner-dark"></div>
+              <div class="card-crown-wrap" data-ornament="card-crown-dark"></div>
               <span class="person-role-badge">Mempelai Pria</span>
               <div class="mirror-frame-box sm">
                 <div class="mirror-photo-mask">
@@ -2754,6 +2916,11 @@ button {
 
             <!-- Akad Nikah -->
             <article class="event-block reveal-left">
+              <div class="card-corner-orn tl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn tr" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn bl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn br" data-ornament="card-corner-dark"></div>
+              <div class="card-crown-wrap" data-ornament="card-crown-dark"></div>
               <h3 class="event-heading">Akad Nikah</h3>
               <p class="event-day" data-bind="akadDay">SABTU</p>
               <p class="event-fulldate" data-bind="akadDate">27 FEBRUARI 2027</p>
@@ -2779,6 +2946,11 @@ button {
 
             <!-- Resepsi -->
             <article class="event-block reveal-right">
+              <div class="card-corner-orn tl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn tr" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn bl" data-ornament="card-corner-dark"></div>
+              <div class="card-corner-orn br" data-ornament="card-corner-dark"></div>
+              <div class="card-crown-wrap" data-ornament="card-crown-dark"></div>
               <h3 class="event-heading">Resepsi</h3>
               <p class="event-day" data-bind="resepsiDay">SABTU</p>
               <p class="event-fulldate" data-bind="resepsiDate">27 FEBRUARI 2027</p>
@@ -2806,6 +2978,7 @@ button {
 
         <!-- SECTION 6: OUR GALLERY (DARK ESPRESSO) -->
         <section class="sec sec-espresso sec-gallery" id="sec-gallery" data-nav="gallery">
+          <div class="batik-parang-wrap" style="margin-bottom:14px" data-ornament="parang-light"></div>
           <div data-ornament="dark-corner-tl"></div>
           <div data-ornament="dark-corner-tr"></div>
           <h3 class="sec-title-display gallery-title reveal">Our Gallery</h3>
@@ -3830,6 +4003,94 @@ window.JAWA_ORNAMENTS = (function () {
     </svg>`;
   }
 
+  // 12. SURYA MAJAPAHIT ROYAL SUNBURST MANDALA (Behind Cover & Hero Mirror Frames)
+  const SURYA_MAJAPAHIT_HALO = `
+  <svg viewBox="0 0 320 320" class="surya-halo-svg" aria-hidden="true">
+    <g transform="translate(160,160)">
+      <circle r="148" fill="none" stroke="#D4AF37" stroke-width="0.9" stroke-dasharray="4,5" opacity="0.45"/>
+      <circle r="134" fill="none" stroke="#B59B82" stroke-width="1.2" opacity="0.5"/>
+      <circle r="112" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+      <!-- 16 Outer Lotus Petals / Surya Rays -->
+      <g fill="none" stroke="#D4AF37" stroke-width="1.1" opacity="0.58">
+        <path d="M0,-152 L10,-118 L0,-108 L-10,-118 Z"/>
+        <path d="M0,152 L10,118 L0,108 L-10,118 Z"/>
+        <path d="M-152,0 L-118,10 L-108,0 L-118,-10 Z"/>
+        <path d="M152,0 L118,10 L108,0 L118,-10 Z"/>
+        <g transform="rotate(45)">
+          <path d="M0,-148 L9,-116 L0,-106 L-9,-116 Z"/>
+          <path d="M0,148 L9,116 L0,106 L-9,116 Z"/>
+          <path d="M-148,0 L-116,9 L-106,0 L-116,-9 Z"/>
+          <path d="M148,0 L116,9 L106,0 L116,-9 Z"/>
+        </g>
+        <g transform="rotate(22.5)">
+          <path d="M0,-140 L5,-118 L0,-110 L-5,-118 Z" opacity="0.65"/>
+          <path d="M0,140 L5,118 L0,110 L-5,118 Z" opacity="0.65"/>
+          <path d="M-140,0 L-118,5 L-110,0 L-118,-5 Z" opacity="0.65"/>
+          <path d="M140,0 L118,5 L110,0 L118,-5 Z" opacity="0.65"/>
+        </g>
+        <g transform="rotate(67.5)">
+          <path d="M0,-140 L5,-118 L0,-110 L-5,-118 Z" opacity="0.65"/>
+          <path d="M0,140 L5,118 L0,110 L-5,118 Z" opacity="0.65"/>
+          <path d="M-140,0 L-118,5 L-110,0 L-118,-5 Z" opacity="0.65"/>
+          <path d="M140,0 L118,5 L110,0 L118,-5 Z" opacity="0.65"/>
+        </g>
+      </g>
+      <!-- Tiny Pearl Dots Around Mandala Ring -->
+      <g fill="#E5C88B" opacity="0.72">
+        <circle cx="0" cy="-134" r="2.6"/><circle cx="0" cy="134" r="2.6"/>
+        <circle cx="-134" cy="0" r="2.6"/><circle cx="134" cy="0" r="2.6"/>
+        <circle cx="95" cy="-95" r="2.2"/><circle cx="-95" cy="-95" r="2.2"/>
+        <circle cx="95" cy="95" r="2.2"/><circle cx="-95" cy="95" r="2.2"/>
+      </g>
+    </g>
+  </svg>`;
+
+  // 13. BATIK PARANG RUSAK ROYAL HERITAGE RIBBON BORDER
+  function batikParangStrip(tone) {
+    const stroke = tone === 'light' ? '#E5C88B' : '#7A5B3E';
+    const fill = tone === 'light' ? '#CBB59D' : '#A67C37';
+    return `
+    <svg viewBox="0 0 430 22" preserveAspectRatio="none" class="batik-parang-svg" aria-hidden="true">
+      <defs>
+        <pattern id="parangUnit_${tone}" width="36" height="22" patternUnits="userSpaceOnUse">
+          <path d="M2,18 C10,16 14,6 22,4 C26,3 29,6 26,10 C22,14 14,14 10,20" fill="none" stroke="${stroke}" stroke-width="1.3" opacity="0.62"/>
+          <path d="M16,18 C22,16 26,8 34,6" fill="none" stroke="${stroke}" stroke-width="1" opacity="0.45"/>
+          <polygon points="18,11 21,8 24,11 21,14" fill="${fill}" opacity="0.45"/>
+        </pattern>
+      </defs>
+      <line x1="0" y1="2" x2="430" y2="2" stroke="${stroke}" stroke-width="0.9" opacity="0.4"/>
+      <rect x="0" y="3" width="430" height="16" fill="url(#parangUnit_${tone})"/>
+      <line x1="0" y1="20" x2="430" y2="20" stroke="${stroke}" stroke-width="0.9" opacity="0.4"/>
+    </svg>`;
+  }
+
+  // 14. ORNATE JAVANESE CARD FILIGREE CROWN (Top of Luxury Cards)
+  function cardCrown(tone) {
+    const stroke = tone === 'light' ? '#E5C88B' : '#8F6A34';
+    const fill = tone === 'light' ? '#C8A870' : '#A67C37';
+    return `
+    <svg viewBox="0 0 180 28" class="card-crown-svg" aria-hidden="true">
+      <path d="M10,16 Q50,16 74,10 Q90,2 90,2 Q90,2 106,10 Q130,16 170,16" fill="none" stroke="${stroke}" stroke-width="1.2" opacity="0.72"/>
+      <path d="M68,14 C74,6 82,4 90,2 C98,4 106,6 112,14 C104,18 96,22 90,25 C84,22 76,18 68,14 Z"
+            fill="${fill}" fill-opacity="0.22" stroke="${stroke}" stroke-width="1.15"/>
+      <circle cx="90" cy="13" r="3" fill="${stroke}"/>
+      <circle cx="60" cy="15" r="2" fill="${stroke}" opacity="0.75"/>
+      <circle cx="120" cy="15" r="2" fill="${stroke}" opacity="0.75"/>
+    </svg>`;
+  }
+
+  // 15. DELICATE GOLD-SEPIA CORNER UKIRAN FOR LIQUID GLASS CARDS
+  function cardCorner(tone) {
+    const stroke = tone === 'light' ? '#E5C88B' : '#966F33';
+    return `
+    <svg viewBox="0 0 48 48" class="card-corner-svg" aria-hidden="true">
+      <path d="M4,42 L4,12 C4,7 7,4 12,4 L42,4" fill="none" stroke="${stroke}" stroke-width="1.5" opacity="0.78"/>
+      <path d="M9,26 C9,14 14,9 26,9" fill="none" stroke="${stroke}" stroke-width="1" opacity="0.55"/>
+      <path d="M8,8 C16,9 22,14 24,22 C16,22 10,16 8,8 Z" fill="${stroke}" opacity="0.32"/>
+      <circle cx="15" cy="15" r="2.2" fill="${stroke}" opacity="0.85"/>
+    </svg>`;
+  }
+
   return {
     SVG_DEFS,
     gebyokHalfArch,
@@ -3842,7 +4103,11 @@ window.JAWA_ORNAMENTS = (function () {
     PILLAR_STRIP,
     GIFT_FRAME_CORNER,
     darkCornerUkiran,
-    wayangGuardian
+    wayangGuardian,
+    SURYA_MAJAPAHIT_HALO,
+    batikParangStrip,
+    cardCrown,
+    cardCorner
   };
 })();
 
@@ -4275,6 +4540,13 @@ window.WEDDING_CONFIG = {
       else if (key === 'gift-corner') el.innerHTML = orn.GIFT_FRAME_CORNER;
       else if (key === 'wayang-left') el.innerHTML = orn.wayangGuardian('left');
       else if (key === 'wayang-right') el.innerHTML = orn.wayangGuardian('right');
+      else if (key === 'surya-halo') el.innerHTML = orn.SURYA_MAJAPAHIT_HALO;
+      else if (key === 'parang-dark') el.innerHTML = orn.batikParangStrip('dark');
+      else if (key === 'parang-light') el.innerHTML = orn.batikParangStrip('light');
+      else if (key === 'card-crown-dark') el.innerHTML = orn.cardCrown('dark');
+      else if (key === 'card-crown-light') el.innerHTML = orn.cardCrown('light');
+      else if (key === 'card-corner-dark') el.innerHTML = orn.cardCorner('dark');
+      else if (key === 'card-corner-light') el.innerHTML = orn.cardCorner('light');
     });
   }
 

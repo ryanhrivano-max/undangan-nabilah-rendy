@@ -149,6 +149,13 @@ window.WEDDING_CONFIG = {
       else if (key === 'gift-corner') el.innerHTML = orn.GIFT_FRAME_CORNER;
       else if (key === 'wayang-left') el.innerHTML = orn.wayangGuardian('left');
       else if (key === 'wayang-right') el.innerHTML = orn.wayangGuardian('right');
+      else if (key === 'surya-halo') el.innerHTML = orn.SURYA_MAJAPAHIT_HALO;
+      else if (key === 'parang-dark') el.innerHTML = orn.batikParangStrip('dark');
+      else if (key === 'parang-light') el.innerHTML = orn.batikParangStrip('light');
+      else if (key === 'card-crown-dark') el.innerHTML = orn.cardCrown('dark');
+      else if (key === 'card-crown-light') el.innerHTML = orn.cardCrown('light');
+      else if (key === 'card-corner-dark') el.innerHTML = orn.cardCorner('dark');
+      else if (key === 'card-corner-light') el.innerHTML = orn.cardCorner('light');
     });
   }
 

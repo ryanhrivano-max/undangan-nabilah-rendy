@@ -907,6 +907,108 @@ button {
 .reveal-delay-4 { transition-delay: 0.48s; }
 
 /* ==========================================================================
+   APPLE iOS 27 LIQUID GLASS (OPTICAL REFRACTION + SPECULAR RIM LIGHT)
+   ========================================================================== */
+.liquid-glass-pill,
+.desktop-monogram-seal,
+.desktop-caption .desktop-meta-bar,
+.cover-royal-crest,
+.hero-monogram-pill {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.24) 0%, rgba(255, 248, 232, 0.08) 50%, rgba(255, 255, 255, 0.16) 100%) !important;
+  backdrop-filter: blur(24px) saturate(190%) brightness(1.06) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(190%) brightness(1.06) !important;
+  border: 1px solid rgba(255, 248, 230, 0.44) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.62),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.28),
+    0 12px 30px rgba(18, 10, 6, 0.26) !important;
+}
+
+.hero-monogram-pill {
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.58) 0%, rgba(250, 242, 228, 0.26) 55%, rgba(255, 255, 255, 0.44) 100%) !important;
+  border: 1px solid rgba(255, 255, 255, 0.72) !important;
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.88),
+    inset 0 -1px 1px rgba(166, 124, 55, 0.25),
+    0 8px 24px rgba(45, 31, 23, 0.12) !important;
+}
+
+/* Surya Majapahit Rotating Celestial Halo + Card Ornament Layers */
+.mirror-halo-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.surya-halo-mount {
+  position: absolute;
+  width: 286px;
+  height: 286px;
+  pointer-events: none;
+  z-index: 0;
+  animation: suryaSpin 46s linear infinite;
+}
+
+.mirror-halo-stage.sm .surya-halo-mount {
+  width: 254px;
+  height: 254px;
+}
+
+.surya-halo-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+@keyframes suryaSpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.batik-parang-wrap {
+  width: 100%;
+  height: 22px;
+  line-height: 0;
+  margin: 2px 0;
+  opacity: 0.92;
+}
+.batik-parang-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.card-crown-wrap {
+  width: 156px;
+  margin: -4px auto 8px;
+  line-height: 0;
+}
+.card-crown-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-corner-orn {
+  position: absolute;
+  width: 34px;
+  height: 34px;
+  pointer-events: none;
+  z-index: 2;
+}
+.card-corner-orn.tl { top: 4px; left: 4px; }
+.card-corner-orn.tr { top: 4px; right: 4px; transform: scaleX(-1); }
+.card-corner-orn.bl { bottom: 4px; left: 4px; transform: scaleY(-1); }
+.card-corner-orn.br { bottom: 4px; right: 4px; transform: scale(-1); }
+.card-corner-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* ==========================================================================
    SECTION 1: HERO (ROYAL KERATON ARCH + GOLD NAMES + SCROLL CUE)
    ========================================================================== */
 .sec-hero {
@@ -990,11 +1092,16 @@ button {
   position: relative;
   z-index: 2;
   margin: 18px auto 0;
-  padding: 24px 20px;
-  border-radius: 16px;
-  background: rgba(255, 251, 244, 0.72);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 10px 28px rgba(56, 39, 28, 0.08), inset 0 0 0 4px rgba(237, 229, 215, 0.7), inset 0 0 0 5px rgba(166, 124, 55, 0.22);
+  padding: 26px 22px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, rgba(255, 255, 255, 0.56) 0%, rgba(248, 240, 226, 0.28) 52%, rgba(255, 253, 248, 0.48) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.24),
+    0 16px 36px rgba(56, 39, 28, 0.12);
 }
 
 .quote-text {
@@ -1083,11 +1190,16 @@ button {
   position: relative;
   z-index: 3;
   margin: 0 4px;
-  padding: 22px 16px 20px;
-  border-radius: 18px;
-  background: rgba(255, 251, 245, 0.72);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 12px 30px rgba(45, 31, 23, 0.08), inset 0 0 0 4px rgba(240, 232, 220, 0.75), inset 0 0 0 5px rgba(166, 124, 55, 0.22);
+  padding: 24px 18px 22px;
+  border-radius: 22px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.6) 0%, rgba(247, 238, 224, 0.3) 50%, rgba(255, 252, 246, 0.5) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.92),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.26),
+    0 16px 38px rgba(45, 31, 23, 0.12);
 }
 
 .person-role-badge {
@@ -1106,7 +1218,7 @@ button {
 
 .person-name {
   font-family: var(--font-display);
-  font-size: 1.44rem;
+  font-size: clamp(1.16rem, 4.4vw, 1.42rem);
   font-weight: 400;
   color: var(--ink-dark);
   margin-top: 12px;
@@ -1206,10 +1318,15 @@ button {
 }
 
 .cd-item {
-  background: linear-gradient(180deg, rgba(255, 251, 245, 0.92), rgba(235, 224, 208, 0.85));
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 6px 16px rgba(45, 31, 23, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
-  border-radius: 12px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.72) 0%, rgba(243, 233, 217, 0.38) 55%, rgba(255, 255, 255, 0.56) 100%);
+  backdrop-filter: blur(18px) saturate(180%);
+  -webkit-backdrop-filter: blur(18px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.92),
+    inset 0 -1px 1px rgba(166, 124, 55, 0.22),
+    0 8px 20px rgba(45, 31, 23, 0.1);
+  border-radius: 14px;
   padding: 11px 4px;
 }
 
@@ -1257,12 +1374,18 @@ button {
 }
 
 .event-block {
-  padding: 20px 14px;
+  position: relative;
+  padding: 24px 16px;
   margin: 4px 0;
-  border-radius: 16px;
-  background: rgba(255, 251, 245, 0.68);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 8px 22px rgba(45, 31, 23, 0.06);
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.58) 0%, rgba(248, 239, 224, 0.3) 55%, rgba(255, 252, 246, 0.48) 100%);
+  backdrop-filter: blur(20px) saturate(180%);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.24),
+    0 14px 32px rgba(45, 31, 23, 0.1);
 }
 
 .event-heading {
@@ -1435,11 +1558,16 @@ button {
 .story-item {
   position: relative;
   margin-bottom: 14px;
-  padding: 14px 16px;
-  border-radius: 14px;
-  background: rgba(255, 248, 236, 0.05);
-  border: 1px solid rgba(229, 200, 139, 0.26);
-  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.22);
+  padding: 16px 18px;
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(255, 250, 240, 0.12) 0%, rgba(255, 248, 236, 0.04) 55%, rgba(229, 200, 139, 0.09) 100%);
+  backdrop-filter: blur(20px) saturate(175%);
+  -webkit-backdrop-filter: blur(20px) saturate(175%);
+  border: 1px solid rgba(255, 244, 222, 0.26);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 250, 238, 0.28),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.2),
+    0 10px 26px rgba(14, 8, 5, 0.3);
 }
 
 .story-item:last-child {
@@ -1525,11 +1653,16 @@ button {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 20px 18px;
-  border-radius: 16px;
-  background: rgba(255, 251, 245, 0.78);
-  border: 1px solid var(--gold-border);
-  box-shadow: 0 10px 26px rgba(45, 31, 23, 0.08);
+  padding: 22px 18px;
+  border-radius: 20px;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.62) 0%, rgba(248, 240, 226, 0.34) 55%, rgba(255, 253, 248, 0.5) 100%);
+  backdrop-filter: blur(22px) saturate(185%);
+  -webkit-backdrop-filter: blur(22px) saturate(185%);
+  border: 1px solid rgba(255, 255, 255, 0.78);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 255, 255, 0.9),
+    inset 0 -1.5px 1px rgba(166, 124, 55, 0.22),
+    0 14px 32px rgba(45, 31, 23, 0.1);
 }
 
 .form-field label,
@@ -1904,11 +2037,14 @@ button {
   gap: 4px;
   padding: 5px 8px;
   border-radius: 999px;
-  background: rgba(46, 33, 26, 0.88);
-  backdrop-filter: blur(14px);
-  -webkit-backdrop-filter: blur(14px);
-  border: 1px solid rgba(229, 200, 139, 0.36);
-  box-shadow: 0 12px 30px rgba(14, 8, 5, 0.48);
+  background: linear-gradient(135deg, rgba(64, 46, 36, 0.62) 0%, rgba(36, 25, 19, 0.48) 55%, rgba(74, 53, 41, 0.58) 100%);
+  backdrop-filter: blur(28px) saturate(210%) brightness(1.1);
+  -webkit-backdrop-filter: blur(28px) saturate(210%) brightness(1.1);
+  border: 1px solid rgba(255, 245, 224, 0.36);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 250, 238, 0.48),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.28),
+    0 14px 36px rgba(12, 7, 4, 0.52);
 }
 
 .nav-dot-btn {
@@ -1919,14 +2055,15 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  color: rgba(245, 239, 230, 0.74);
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  color: rgba(245, 239, 230, 0.78);
+  transition: background 0.22s ease, color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
 }
 
 .nav-dot-btn:hover,
 .nav-dot-btn.is-active {
-  background: rgba(216, 197, 174, 0.22);
+  background: linear-gradient(135deg, rgba(255, 248, 232, 0.34), rgba(212, 175, 55, 0.22));
   color: #FFFFFF;
+  box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.55), 0 4px 12px rgba(0, 0, 0, 0.25);
 }
 
 .nav-tooltip {
@@ -1968,15 +2105,18 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(46, 33, 26, 0.88);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(229, 200, 139, 0.38);
+  background: linear-gradient(135deg, rgba(68, 49, 38, 0.64) 0%, rgba(36, 25, 19, 0.5) 100%);
+  backdrop-filter: blur(26px) saturate(200%) brightness(1.08);
+  -webkit-backdrop-filter: blur(26px) saturate(200%) brightness(1.08);
+  border: 1px solid rgba(255, 245, 224, 0.38);
   color: #FAF4EB;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.42);
+  box-shadow:
+    inset 0 1.5px 1px rgba(255, 250, 238, 0.52),
+    inset 0 -1px 1px rgba(212, 175, 55, 0.28),
+    0 10px 26px rgba(12, 7, 4, 0.44);
   transition: transform 0.2s ease, background 0.2s ease;
 }
 

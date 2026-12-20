@@ -625,6 +625,94 @@ window.JAWA_ORNAMENTS = (function () {
     </svg>`;
   }
 
+  // 12. SURYA MAJAPAHIT ROYAL SUNBURST MANDALA (Behind Cover & Hero Mirror Frames)
+  const SURYA_MAJAPAHIT_HALO = `
+  <svg viewBox="0 0 320 320" class="surya-halo-svg" aria-hidden="true">
+    <g transform="translate(160,160)">
+      <circle r="148" fill="none" stroke="#D4AF37" stroke-width="0.9" stroke-dasharray="4,5" opacity="0.45"/>
+      <circle r="134" fill="none" stroke="#B59B82" stroke-width="1.2" opacity="0.5"/>
+      <circle r="112" fill="none" stroke="#D4AF37" stroke-width="0.8" opacity="0.4"/>
+      <!-- 16 Outer Lotus Petals / Surya Rays -->
+      <g fill="none" stroke="#D4AF37" stroke-width="1.1" opacity="0.58">
+        <path d="M0,-152 L10,-118 L0,-108 L-10,-118 Z"/>
+        <path d="M0,152 L10,118 L0,108 L-10,118 Z"/>
+        <path d="M-152,0 L-118,10 L-108,0 L-118,-10 Z"/>
+        <path d="M152,0 L118,10 L108,0 L118,-10 Z"/>
+        <g transform="rotate(45)">
+          <path d="M0,-148 L9,-116 L0,-106 L-9,-116 Z"/>
+          <path d="M0,148 L9,116 L0,106 L-9,116 Z"/>
+          <path d="M-148,0 L-116,9 L-106,0 L-116,-9 Z"/>
+          <path d="M148,0 L116,9 L106,0 L116,-9 Z"/>
+        </g>
+        <g transform="rotate(22.5)">
+          <path d="M0,-140 L5,-118 L0,-110 L-5,-118 Z" opacity="0.65"/>
+          <path d="M0,140 L5,118 L0,110 L-5,118 Z" opacity="0.65"/>
+          <path d="M-140,0 L-118,5 L-110,0 L-118,-5 Z" opacity="0.65"/>
+          <path d="M140,0 L118,5 L110,0 L118,-5 Z" opacity="0.65"/>
+        </g>
+        <g transform="rotate(67.5)">
+          <path d="M0,-140 L5,-118 L0,-110 L-5,-118 Z" opacity="0.65"/>
+          <path d="M0,140 L5,118 L0,110 L-5,118 Z" opacity="0.65"/>
+          <path d="M-140,0 L-118,5 L-110,0 L-118,-5 Z" opacity="0.65"/>
+          <path d="M140,0 L118,5 L110,0 L118,-5 Z" opacity="0.65"/>
+        </g>
+      </g>
+      <!-- Tiny Pearl Dots Around Mandala Ring -->
+      <g fill="#E5C88B" opacity="0.72">
+        <circle cx="0" cy="-134" r="2.6"/><circle cx="0" cy="134" r="2.6"/>
+        <circle cx="-134" cy="0" r="2.6"/><circle cx="134" cy="0" r="2.6"/>
+        <circle cx="95" cy="-95" r="2.2"/><circle cx="-95" cy="-95" r="2.2"/>
+        <circle cx="95" cy="95" r="2.2"/><circle cx="-95" cy="95" r="2.2"/>
+      </g>
+    </g>
+  </svg>`;
+
+  // 13. BATIK PARANG RUSAK ROYAL HERITAGE RIBBON BORDER
+  function batikParangStrip(tone) {
+    const stroke = tone === 'light' ? '#E5C88B' : '#7A5B3E';
+    const fill = tone === 'light' ? '#CBB59D' : '#A67C37';
+    return `
+    <svg viewBox="0 0 430 22" preserveAspectRatio="none" class="batik-parang-svg" aria-hidden="true">
+      <defs>
+        <pattern id="parangUnit_${tone}" width="36" height="22" patternUnits="userSpaceOnUse">
+          <path d="M2,18 C10,16 14,6 22,4 C26,3 29,6 26,10 C22,14 14,14 10,20" fill="none" stroke="${stroke}" stroke-width="1.3" opacity="0.62"/>
+          <path d="M16,18 C22,16 26,8 34,6" fill="none" stroke="${stroke}" stroke-width="1" opacity="0.45"/>
+          <polygon points="18,11 21,8 24,11 21,14" fill="${fill}" opacity="0.45"/>
+        </pattern>
+      </defs>
+      <line x1="0" y1="2" x2="430" y2="2" stroke="${stroke}" stroke-width="0.9" opacity="0.4"/>
+      <rect x="0" y="3" width="430" height="16" fill="url(#parangUnit_${tone})"/>
+      <line x1="0" y1="20" x2="430" y2="20" stroke="${stroke}" stroke-width="0.9" opacity="0.4"/>
+    </svg>`;
+  }
+
+  // 14. ORNATE JAVANESE CARD FILIGREE CROWN (Top of Luxury Cards)
+  function cardCrown(tone) {
+    const stroke = tone === 'light' ? '#E5C88B' : '#8F6A34';
+    const fill = tone === 'light' ? '#C8A870' : '#A67C37';
+    return `
+    <svg viewBox="0 0 180 28" class="card-crown-svg" aria-hidden="true">
+      <path d="M10,16 Q50,16 74,10 Q90,2 90,2 Q90,2 106,10 Q130,16 170,16" fill="none" stroke="${stroke}" stroke-width="1.2" opacity="0.72"/>
+      <path d="M68,14 C74,6 82,4 90,2 C98,4 106,6 112,14 C104,18 96,22 90,25 C84,22 76,18 68,14 Z"
+            fill="${fill}" fill-opacity="0.22" stroke="${stroke}" stroke-width="1.15"/>
+      <circle cx="90" cy="13" r="3" fill="${stroke}"/>
+      <circle cx="60" cy="15" r="2" fill="${stroke}" opacity="0.75"/>
+      <circle cx="120" cy="15" r="2" fill="${stroke}" opacity="0.75"/>
+    </svg>`;
+  }
+
+  // 15. DELICATE GOLD-SEPIA CORNER UKIRAN FOR LIQUID GLASS CARDS
+  function cardCorner(tone) {
+    const stroke = tone === 'light' ? '#E5C88B' : '#966F33';
+    return `
+    <svg viewBox="0 0 48 48" class="card-corner-svg" aria-hidden="true">
+      <path d="M4,42 L4,12 C4,7 7,4 12,4 L42,4" fill="none" stroke="${stroke}" stroke-width="1.5" opacity="0.78"/>
+      <path d="M9,26 C9,14 14,9 26,9" fill="none" stroke="${stroke}" stroke-width="1" opacity="0.55"/>
+      <path d="M8,8 C16,9 22,14 24,22 C16,22 10,16 8,8 Z" fill="${stroke}" opacity="0.32"/>
+      <circle cx="15" cy="15" r="2.2" fill="${stroke}" opacity="0.85"/>
+    </svg>`;
+  }
+
   return {
     SVG_DEFS,
     gebyokHalfArch,
@@ -637,6 +725,10 @@ window.JAWA_ORNAMENTS = (function () {
     PILLAR_STRIP,
     GIFT_FRAME_CORNER,
     darkCornerUkiran,
-    wayangGuardian
+    wayangGuardian,
+    SURYA_MAJAPAHIT_HALO,
+    batikParangStrip,
+    cardCrown,
+    cardCorner
   };
 })();
