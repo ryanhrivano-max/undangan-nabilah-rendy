@@ -331,9 +331,10 @@ window.WEDDING_CONFIG = {
       gate.classList.add('opening');
       if (scroller) scroller.classList.remove('locked');
 
-      // Start offline Javanese Gamelan ambient music
+      // Start offline Javanese Wedding Gamelan Ensemble
       if (window.JawaAudio && window.JawaAudio.start()) {
         if (musicFab) musicFab.classList.add('spinning');
+        showToast('Alunan Gamelan Pengantin diputar');
       }
 
       setTimeout(function () {
