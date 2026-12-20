@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Wedding of Nabilah &amp; Rendy — Luxury Jawa Art</title>
   <meta name="description" content="Undangan Pernikahan Digital Adat Jawa Luxury Art — Nabilah &amp; Rendy" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233E2E26'/%3E%3Cpath d='M32 10 L46 34 L38 50 L26 50 L18 34 Z' fill='%23D4AF37'/%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Great+Vibes&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -33,6 +34,10 @@
   --btn-champagne-hover: #D4C2AE;
   --btn-espresso: #594437;
   --btn-espresso-hover: #47352A;
+  --gold-foil: #D4AF37;
+  --gold-soft: #E5C88B;
+  --gold-antique: #A67C37;
+  --gold-border: rgba(198, 162, 92, 0.48);
   --status-hadir: #4AA951;
   --status-hadir-dark: #3B8F41;
 
@@ -41,7 +46,7 @@
   --font-script: 'Great Vibes', 'Brush Script MT', cursive;
   --font-sans: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
 
-  --panel-w: 430px;
+  --panel-w: 440px;
   --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-gate: cubic-bezier(0.76, 0, 0.24, 1);
 }
@@ -122,8 +127,8 @@ button {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 22%;
-  filter: sepia(14%) contrast(1.04) brightness(0.92);
+  object-position: center 16%;
+  filter: sepia(12%) contrast(1.06) brightness(0.92);
   transform: scale(1.03);
   animation: slowKenBurns 26s ease-in-out infinite alternate;
 }
@@ -137,9 +142,45 @@ button {
   position: absolute;
   inset: 0;
   background:
-    radial-gradient(circle at 55% 38%, rgba(41, 29, 22, 0.06) 0%, rgba(36, 24, 18, 0.45) 100%),
-    linear-gradient(to top, rgba(46, 33, 26, 0.94) 0%, rgba(56, 41, 33, 0.45) 28%, transparent 58%);
+    radial-gradient(circle at 52% 38%, rgba(41, 29, 22, 0.04) 0%, rgba(28, 18, 13, 0.56) 100%),
+    linear-gradient(to top, rgba(33, 22, 16, 0.96) 0%, rgba(46, 33, 26, 0.55) 28%, transparent 56%),
+    linear-gradient(to bottom, rgba(33, 22, 16, 0.52) 0%, transparent 24%);
   pointer-events: none;
+}
+
+/* Museum-Grade Royal Keraton Double-Gold Frame on Desktop Stage */
+.desktop-royal-border {
+  position: absolute;
+  inset: 18px;
+  border: 1px solid rgba(229, 200, 139, 0.38);
+  pointer-events: none;
+  z-index: 4;
+}
+.desktop-royal-border::before {
+  content: '';
+  position: absolute;
+  inset: 6px;
+  border: 1px solid rgba(229, 200, 139, 0.18);
+}
+
+.desktop-monogram-seal {
+  position: absolute;
+  top: 34px;
+  left: 38px;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  background: rgba(33, 22, 16, 0.58);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(229, 200, 139, 0.42);
+  color: var(--gold-soft);
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
 }
 
 .desktop-foliage {
@@ -164,44 +205,77 @@ button {
 
 .desktop-caption {
   position: absolute;
-  left: clamp(32px, 5vw, 68px);
-  bottom: clamp(36px, 6vh, 64px);
-  z-index: 4;
+  left: clamp(38px, 5vw, 68px);
+  right: clamp(38px, 5vw, 68px);
+  bottom: clamp(36px, 5.5vh, 60px);
+  z-index: 5;
   color: var(--ink-cream);
-  max-width: 560px;
+  max-width: 600px;
 }
 
 .desktop-caption .eyebrow {
   font-family: var(--font-serif);
   font-size: 0.95rem;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.28em;
   text-transform: uppercase;
-  color: var(--ink-champagne);
-  margin-bottom: 8px;
+  color: var(--gold-soft);
+  margin-bottom: 6px;
 }
 
 .desktop-caption h1 {
   font-family: var(--font-display);
-  font-size: clamp(2.1rem, 3.6vw, 3.35rem);
+  font-size: clamp(2.2rem, 3.7vw, 3.45rem);
   font-weight: 400;
   line-height: 1.15;
-  color: #FAF4EB;
-  text-shadow: 0 4px 24px rgba(24, 15, 10, 0.55);
+  background: linear-gradient(135deg, #FFF8EC 0%, #E5C88B 50%, #FAF0DF 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  filter: drop-shadow(0 4px 18px rgba(20, 12, 8, 0.65));
 }
 
 .desktop-caption h1 .amp {
   font-family: var(--font-serif);
   font-style: italic;
-  color: var(--ink-champagne);
+  color: var(--gold-soft);
+  -webkit-text-fill-color: var(--gold-soft);
   font-size: 1.12em;
 }
 
+.desktop-caption .desktop-meta-bar {
+  margin-top: 14px;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(36, 24, 17, 0.62);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(229, 200, 139, 0.34);
+}
+
 .desktop-caption .date-sub {
-  margin-top: 12px;
-  font-size: 0.9rem;
-  letter-spacing: 0.16em;
+  margin-top: 0;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: rgba(245, 239, 230, 0.85);
+  color: #FAF4EB;
+}
+
+.desktop-meta-dot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--gold-soft);
+}
+
+.desktop-meta-venue {
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-champagne);
 }
 
 /* ==========================================================================
@@ -214,9 +288,15 @@ button {
   margin: 0 auto;
   height: 100%;
   background: var(--bg-parchment);
-  box-shadow: -12px 0 40px rgba(15, 9, 6, 0.55);
+  box-shadow: -14px 0 46px rgba(10, 6, 4, 0.68);
   overflow: hidden;
   flex-shrink: 0;
+}
+
+@media (min-width: 900px) {
+  .invitation-frame {
+    border-left: 2px solid rgba(212, 175, 55, 0.45);
+  }
 }
 
 @media (max-width: 899px) {
@@ -404,27 +484,61 @@ button {
 }
 
 .btn-open-invite {
+  position: relative;
+  overflow: hidden;
   margin-top: 18px;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 9px;
-  min-height: 44px;
-  padding: 11px 28px;
+  min-height: 46px;
+  padding: 11px 30px;
   border-radius: 999px;
-  background: var(--btn-champagne);
+  background: linear-gradient(135deg, #DFC8A2 0%, #C6AE8A 50%, #D9C39F 100%);
+  border: 1px solid rgba(255, 244, 222, 0.55);
   color: var(--ink-dark);
   font-size: 0.88rem;
-  font-weight: 600;
-  letter-spacing: 0.03em;
-  box-shadow: 0 8px 24px rgba(18, 10, 6, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.45);
-  transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  box-shadow: 0 10px 28px rgba(14, 8, 5, 0.48), inset 0 1px 0 rgba(255, 255, 255, 0.6);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-open-invite::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 65%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.48), transparent);
+  transform: skewX(-22deg);
+  animation: goldSweep 3.4s ease-in-out infinite;
+}
+
+@keyframes goldSweep {
+  0%, 55% { left: -120%; }
+  100% { left: 160%; }
 }
 
 .btn-open-invite:hover {
-  background: var(--btn-champagne-hover);
   transform: translateY(-2px);
-  box-shadow: 0 12px 28px rgba(18, 10, 6, 0.48);
+  box-shadow: 0 14px 32px rgba(14, 8, 5, 0.56);
+}
+
+.cover-royal-crest {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  padding: 4px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(229, 200, 139, 0.38);
+  background: rgba(29, 19, 13, 0.46);
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  color: var(--gold-soft);
 }
 
 .btn-open-invite:active {
@@ -722,27 +836,30 @@ button {
 }
 
 .btn-espresso {
+  position: relative;
+  overflow: hidden;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 8px;
   min-height: 44px;
-  padding: 10px 24px;
+  padding: 10px 26px;
   border-radius: 999px;
-  background: var(--btn-espresso);
+  background: linear-gradient(135deg, #624B3D 0%, #4A372C 100%);
+  border: 1px solid rgba(212, 175, 55, 0.42);
   color: #FAF4EB;
   font-size: 0.84rem;
   font-weight: 600;
-  letter-spacing: 0.03em;
+  letter-spacing: 0.04em;
   text-decoration: none;
-  box-shadow: 0 6px 16px rgba(45, 31, 23, 0.24);
+  box-shadow: 0 8px 20px rgba(45, 31, 23, 0.28), inset 0 1px 0 rgba(255, 240, 214, 0.16);
   transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
 }
 
 .btn-espresso:hover {
-  background: var(--btn-espresso-hover);
+  background: linear-gradient(135deg, #523E32 0%, #3C2B22 100%);
   transform: translateY(-1px);
-  box-shadow: 0 8px 20px rgba(45, 31, 23, 0.34);
+  box-shadow: 0 10px 24px rgba(45, 31, 23, 0.36);
 }
 
 .btn-espresso:active {
@@ -802,68 +919,99 @@ button {
 .reveal-delay-4 { transition-delay: 0.48s; }
 
 /* ==========================================================================
-   SECTION 1: HERO
+   SECTION 1: HERO (ROYAL KERATON ARCH + GOLD NAMES + SCROLL CUE)
    ========================================================================== */
 .sec-hero {
   min-height: 100vh;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding-top: 32px;
-  padding-bottom: 74px;
-  gap: 10px;
+  justify-content: space-between;
+  padding-top: 26px;
+  padding-bottom: 68px;
   text-align: center;
 }
 
 .hero-inner {
   position: relative;
   z-index: 3;
-  padding: 10px 24px 12px;
+  padding: 14px 24px 6px;
+  margin: auto 0;
+}
+
+.hero-monogram-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 14px;
+  margin-bottom: 14px;
+  border-radius: 999px;
+  border: 1px solid var(--gold-border);
+  background: rgba(255, 250, 241, 0.65);
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  letter-spacing: 0.2em;
+  color: var(--ink-dark);
 }
 
 .hero-eyebrow {
   font-family: var(--font-serif);
   font-size: 0.8rem;
-  letter-spacing: 0.26em;
+  letter-spacing: 0.28em;
   text-transform: uppercase;
   color: var(--ink-muted);
-  margin-top: 18px;
+  margin-top: 16px;
 }
 
 .hero-names {
   font-family: var(--font-display);
-  font-size: 2.05rem;
+  font-size: 2.15rem;
   font-weight: 400;
   color: var(--ink-dark);
   margin-top: 4px;
+  text-shadow: 0 1px 0 rgba(255, 250, 240, 0.8);
 }
 
 .hero-names .amp {
   font-family: var(--font-serif);
   font-style: italic;
-  color: var(--ink-sepia);
+  color: var(--gold-antique);
 }
 
 .hero-date {
-  margin-top: 6px;
-  font-size: 0.86rem;
-  font-weight: 500;
-  letter-spacing: 0.08em;
-  color: var(--ink-muted);
+  margin-top: 8px;
+  display: inline-block;
+  padding: 4px 14px;
+  border-top: 1px solid rgba(166, 124, 55, 0.35);
+  border-bottom: 1px solid rgba(166, 124, 55, 0.35);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  color: var(--ink-dark);
 }
 
 /* ==========================================================================
-   SECTION 2: QUOTE (QS. AR-RUM 21)
+   SECTION 2: QUOTE (LUXURY CARTOUCHE CARD)
    ========================================================================== */
 .sec-quote {
-  padding: 36px 24px 28px;
+  padding: 36px 20px 34px;
   text-align: center;
+}
+
+.quote-cartouche {
+  position: relative;
+  z-index: 2;
+  margin: 18px auto 0;
+  padding: 24px 20px;
+  border-radius: 16px;
+  background: rgba(255, 251, 244, 0.72);
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 10px 28px rgba(56, 39, 28, 0.08), inset 0 0 0 4px rgba(237, 229, 215, 0.7), inset 0 0 0 5px rgba(166, 124, 55, 0.22);
 }
 
 .quote-text {
   max-width: 340px;
-  margin: 18px auto 0;
+  margin: 8px auto 0;
   font-family: var(--font-serif);
   font-size: 1.04rem;
   font-style: italic;
@@ -872,12 +1020,12 @@ button {
 }
 
 .quote-ref {
-  margin-top: 10px;
-  font-size: 0.8rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
+  margin-top: 12px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  color: var(--ink-dark);
+  color: var(--gold-antique);
 }
 
 /* ==========================================================================
@@ -946,12 +1094,31 @@ button {
 .person-card {
   position: relative;
   z-index: 3;
-  padding: 8px 0;
+  margin: 0 4px;
+  padding: 22px 16px 20px;
+  border-radius: 18px;
+  background: rgba(255, 251, 245, 0.72);
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 12px 30px rgba(45, 31, 23, 0.08), inset 0 0 0 4px rgba(240, 232, 220, 0.75), inset 0 0 0 5px rgba(166, 124, 55, 0.22);
+}
+
+.person-role-badge {
+  display: inline-block;
+  margin-bottom: 10px;
+  padding: 3px 12px;
+  border-radius: 999px;
+  background: rgba(166, 124, 55, 0.14);
+  border: 1px solid rgba(166, 124, 55, 0.35);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--ink-dark);
 }
 
 .person-name {
   font-family: var(--font-display);
-  font-size: 1.48rem;
+  font-size: 1.44rem;
   font-weight: 400;
   color: var(--ink-dark);
   margin-top: 12px;
@@ -1051,15 +1218,16 @@ button {
 }
 
 .cd-item {
-  background: rgba(74, 58, 49, 0.08);
-  border: 1px solid rgba(114, 93, 78, 0.24);
-  border-radius: 10px;
-  padding: 10px 4px;
+  background: linear-gradient(180deg, rgba(255, 251, 245, 0.92), rgba(235, 224, 208, 0.85));
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 6px 16px rgba(45, 31, 23, 0.08), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+  border-radius: 12px;
+  padding: 11px 4px;
 }
 
 .cd-num {
   font-family: var(--font-serif);
-  font-size: 1.65rem;
+  font-size: 1.7rem;
   font-weight: 700;
   line-height: 1.1;
   color: var(--ink-dark);
@@ -1067,9 +1235,11 @@ button {
 }
 
 .cd-lbl {
-  font-size: 0.7rem;
-  font-weight: 500;
-  color: var(--ink-muted);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--gold-antique);
   margin-top: 3px;
 }
 
@@ -1099,7 +1269,12 @@ button {
 }
 
 .event-block {
-  padding: 6px 8px;
+  padding: 20px 14px;
+  margin: 4px 0;
+  border-radius: 16px;
+  background: rgba(255, 251, 245, 0.68);
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 8px 22px rgba(45, 31, 23, 0.06);
 }
 
 .event-heading {
@@ -1187,14 +1362,21 @@ button {
 
 .gallery-tile {
   position: relative;
-  border-radius: 10px;
+  border-radius: 12px;
   overflow: hidden;
   background: #2A1D16;
-  border: 1px solid rgba(216, 197, 174, 0.24);
+  border: 1px solid rgba(229, 200, 139, 0.36);
+  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.36);
   cursor: pointer;
   padding: 0;
   width: 100%;
   display: block;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gallery-tile:hover {
+  border-color: rgba(229, 200, 139, 0.78);
+  box-shadow: 0 10px 26px rgba(14, 8, 5, 0.5), 0 0 0 1px rgba(229, 200, 139, 0.25);
 }
 
 .gallery-tile.tall { aspect-ratio: 3 / 4.2; }
@@ -1259,27 +1441,32 @@ button {
   top: 8px;
   bottom: 8px;
   width: 1.5px;
-  background: linear-gradient(to bottom, var(--ink-champagne), rgba(216, 197, 174, 0.2));
+  background: linear-gradient(to bottom, var(--gold-soft), rgba(229, 200, 139, 0.18));
 }
 
 .story-item {
   position: relative;
-  padding-bottom: 22px;
+  margin-bottom: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: rgba(255, 248, 236, 0.05);
+  border: 1px solid rgba(229, 200, 139, 0.26);
+  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.22);
 }
 
 .story-item:last-child {
-  padding-bottom: 8px;
+  margin-bottom: 6px;
 }
 
 .story-dot {
   position: absolute;
-  left: -24px;
-  top: 5px;
+  left: -25px;
+  top: 19px;
   width: 11px;
   height: 11px;
   border-radius: 50%;
-  background: var(--ink-champagne);
-  box-shadow: 0 0 0 4px rgba(216, 197, 174, 0.2);
+  background: var(--gold-soft);
+  box-shadow: 0 0 0 4px rgba(229, 200, 139, 0.22);
 }
 
 .story-head {
@@ -1350,6 +1537,11 @@ button {
   display: flex;
   flex-direction: column;
   gap: 12px;
+  padding: 20px 18px;
+  border-radius: 16px;
+  background: rgba(255, 251, 245, 0.78);
+  border: 1px solid var(--gold-border);
+  box-shadow: 0 10px 26px rgba(45, 31, 23, 0.08);
 }
 
 .form-field label,
@@ -1716,7 +1908,7 @@ button {
 .bottom-nav {
   position: absolute;
   left: 50%;
-  bottom: 16px;
+  bottom: max(14px, env(safe-area-inset-bottom));
   transform: translateX(-50%);
   z-index: 40;
   display: flex;
@@ -1724,11 +1916,11 @@ button {
   gap: 4px;
   padding: 5px 8px;
   border-radius: 999px;
-  background: rgba(58, 43, 35, 0.84);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(216, 197, 174, 0.28);
-  box-shadow: 0 10px 28px rgba(18, 10, 6, 0.42);
+  background: rgba(46, 33, 26, 0.88);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(229, 200, 139, 0.36);
+  box-shadow: 0 12px 30px rgba(14, 8, 5, 0.48);
 }
 
 .nav-dot-btn {
@@ -1777,7 +1969,7 @@ button {
 .side-fab-stack {
   position: absolute;
   right: 12px;
-  bottom: 84px;
+  bottom: calc(82px + env(safe-area-inset-bottom));
   z-index: 40;
   display: flex;
   flex-direction: column;
@@ -1788,15 +1980,15 @@ button {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(58, 43, 35, 0.84);
+  background: rgba(46, 33, 26, 0.88);
   backdrop-filter: blur(10px);
   -webkit-backdrop-filter: blur(10px);
-  border: 1px solid rgba(216, 197, 174, 0.32);
+  border: 1px solid rgba(229, 200, 139, 0.38);
   color: #FAF4EB;
   display: flex;
   align-items: center;
   justify-content: center;
-  box-shadow: 0 6px 18px rgba(18, 10, 6, 0.36);
+  box-shadow: 0 8px 20px rgba(14, 8, 5, 0.42);
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
@@ -2288,6 +2480,18 @@ button {
   transform: translateX(-50%) translateY(0);
 }
 
+@media (max-width: 400px) {
+  .mirror-frame-box.lg { width: 214px; }
+  .mirror-frame-box.sm { width: 178px; }
+  .hero-names, .cover-names { font-size: 1.75rem; }
+  .gebyok-framed-card { margin: -16px 14px 0; padding: 14px 14px 28px; }
+  .gebyok-pillar-pattern { width: 14px; }
+  .countdown-grid { gap: 6px; }
+  .cd-num { font-size: 1.45rem; }
+  .bottom-nav { padding: 4px 6px; gap: 2px; }
+  .nav-dot-btn { width: 40px; height: 40px; }
+}
+
 /* Reduced Motion Respect */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -2319,13 +2523,21 @@ button {
     <aside class="desktop-stage" aria-label="Foto Mempelai Nabilah dan Rendy">
       <img class="desktop-stage-bg" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-gaze.jpg" alt="Nabilah dan Rendy dalam busana adat Jawa" />
       <div class="desktop-stage-scrim"></div>
+      <div class="desktop-royal-border" aria-hidden="true"></div>
+      <div class="desktop-monogram-seal" aria-hidden="true">
+        <span>N</span><span>&bull;</span><span>R</span>
+      </div>
       <div class="desktop-foliage tl" data-ornament="foliage-tl-light"></div>
       <div class="desktop-foliage tr" data-ornament="foliage-tr-light"></div>
       <canvas id="bokeh-canvas" aria-hidden="true"></canvas>
       <div class="desktop-caption">
         <p class="eyebrow">The Wedding Of</p>
         <h1><span data-bind="brideShort">Nabilah</span> <span class="amp">&amp;</span> <span data-bind="groomShort">Rendy</span></h1>
-        <p class="date-sub" data-bind="eventDateDisplay">Sabtu, 27 Februari 2027</p>
+        <div class="desktop-meta-bar">
+          <p class="date-sub" data-bind="eventDateDisplay">Sabtu, 27 Februari 2027</p>
+          <span class="desktop-meta-dot" aria-hidden="true"></span>
+          <span class="desktop-meta-venue" data-bind="akadVenue">Pendopo Agung Royal Heritage</span>
+        </div>
       </div>
     </aside>
 
@@ -2345,6 +2557,7 @@ button {
         <div class="gate-seam-glow" aria-hidden="true"></div>
 
         <div class="cover-content">
+          <div class="cover-royal-crest" aria-hidden="true">N &bull; R</div>
           <div class="mirror-frame-box sm">
             <div class="mirror-photo-mask">
               <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-closeup.jpg" alt="Potret Nabilah dan Rendy mengenakan busana adat Jawa Solo" />
@@ -2386,6 +2599,7 @@ button {
           <div data-ornament="foliage-br"></div>
 
           <div class="hero-inner">
+            <div class="hero-monogram-pill reveal" aria-hidden="true">NABILAH &bull; RENDY</div>
             <div class="mirror-frame-box lg reveal-zoom">
               <div class="mirror-photo-mask">
                 <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/couple-closeup.jpg" alt="Nabilah dan Rendy dalam balutan busana beludru adat Jawa" />
@@ -2414,11 +2628,13 @@ button {
             <img class="mirror-frame-overlay" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/ornaments/mirror-frame-wide.png" alt="" aria-hidden="true" />
           </div>
 
-          <div class="jawa-divider-wrap reveal" data-ornament="jawa-divider-dark"></div>
-          <blockquote class="quote-text reveal reveal-delay-1">
-            &ldquo;Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.&rdquo;
-          </blockquote>
-          <p class="quote-ref reveal reveal-delay-2">&mdash; QS. Ar-Rum : 21 &mdash;</p>
+          <div class="quote-cartouche reveal">
+            <div class="jawa-divider-wrap" style="margin:0 auto 6px" data-ornament="jawa-divider-dark"></div>
+            <blockquote class="quote-text">
+              &ldquo;Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.&rdquo;
+            </blockquote>
+            <p class="quote-ref">&mdash; QS. Ar-Rum : 21 &mdash;</p>
+          </div>
         </section>
 
         <!-- SECTION 3: MEMPELAI (BRIDE & GROOM) -->
@@ -2439,6 +2655,7 @@ button {
 
             <!-- Bride -->
             <article class="person-card reveal-left">
+              <span class="person-role-badge">Mempelai Wanita</span>
               <div class="mirror-frame-box sm">
                 <div class="mirror-photo-mask">
                   <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/bride-portrait.jpg" alt="Mempelai wanita Nabilah dalam kebaya beludru adat Jawa" />
@@ -2463,6 +2680,7 @@ button {
 
             <!-- Groom -->
             <article class="person-card reveal-right">
+              <span class="person-role-badge">Mempelai Pria</span>
               <div class="mirror-frame-box sm">
                 <div class="mirror-photo-mask">
                   <img src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" data-asset="assets/photos/groom-portrait.jpg" alt="Mempelai pria Rendy dalam beskap beludru dan blangkon Solo" />
